@@ -1,3 +1,6 @@
+**Version 4.0.11**
+- Fix #221 (Fahrenheit limit bug)
+
 **Version 4.0.10**
 - Fix #220 (UI bug on mobile)
 - Fix #221 (Fahrenheit bug)
