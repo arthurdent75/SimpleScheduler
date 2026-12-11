@@ -1,4 +1,4 @@
-version: "4.0.11"
+version: "4.0.14"
 name: Simple Scheduler
 description: Entities Scheduler
 slug: simplescheduler
@@ -14,9 +14,9 @@ panel_admin: false
 panel_title: Scheduler
 panel_icon: mdi:calendar-clock
 services:
-  - mqtt:need 
+  - mqtt:want
 map:
-  - app_config:rw
+  - addon_config:rw
   - share:rw
 options: {}
 schema:

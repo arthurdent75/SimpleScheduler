@@ -1,3 +1,6 @@
+**Version 4.0.14**
+- Fix #223 (Blank screen on iPhone)
+
 **Version 4.0.11**
 - Fix #221 (Fahrenheit limit bug)
 

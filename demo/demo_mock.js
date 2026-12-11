@@ -13,7 +13,7 @@
   const schedulers = new Map(S.schedulers.map(s => [s.id, s]));
   let logLines = DATA.log.slice();
 
-  const APP_VERSION = '4.0.6';
+  const APP_VERSION = '4.0';    // the demo always shows 4.0 (DEMO_VERSION in export_demo.py)
   const VALID_DOMAINS = ['light','scene','switch','button','script','camera','climate','cover','vacuum','fan',
                          'humidifier','valve','automation','input_boolean','input_button','media_player'];
   const HVAC_MODES = ['heat','cool','heat_cool','auto','dry','fan_only'];
@@ -122,8 +122,8 @@
       const extra = {}, src = item.extra && typeof item.extra === 'object' ? item.extra : {};
       if (item.action === 'on'){
         for (const [key, low, high, decimals] of [['brightness',1,100,0],['brightness_abs',1,255,0],['kelvin',1000,10000,0],
-                                                  ['position',0,100,0],['fan',0,100,0],['temperature',5,40,1],
-                                                  ['temperature_low',5,40,1],['temperature_high',5,40,1],['humidity',0,100,0]]){
+                                                  ['position',0,100,0],['fan',0,100,0],['temperature',0,110,1],
+                                                  ['temperature_low',0,110,1],['temperature_high',0,110,1],['humidity',0,100,0]]){
           const v = src[key];
           if (v === undefined || v === null || v === '') continue;
           const n = Number(v);
